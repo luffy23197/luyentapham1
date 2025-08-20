@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script>
+        // Hàm có 1 tham số: trả về số tăng thêm 1
+        function tang1(x) {
+            return Number(x) + 1; // Number() để tránh cộng chuỗi
+        }
+    </script>
+</head>
+<body>
+<label>Nhập số: <input id="so" type="number" value="5"></label>
+<button onclick="document.getElementById('kq').textContent = tang1(document.getElementById('so').value)">
+    Tính
+</button>
+<p>Kết quả: <strong id="kq"></strong></p>
+</body>
+</html>

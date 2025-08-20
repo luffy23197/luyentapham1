@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script>
+        // Nếu a > b: hiện alert. Ngược lại: trả về a + b
+        function soSanhHoacTong(a, b) {
+            if (a > b) {
+                alert("Tham số 1 lớn hơn tham số 2");
+                return null; // không trả về tổng
+            }
+            return a + b;
+        }
+    </script>
+</head>
+<body>
+<input id="a" type="number" value="5">
+<input id="b" type="number" value="7">
+<button onclick="
+    const kq = soSanhHoacTong(Number(a.value), Number(b.value));
+    kq === null ? kqSpan.textContent = '(đã hiện thông báo)'
+                : kqSpan.textContent = kq;
+  ">Chạy</button>
+<p>Kết quả: <strong id="kqSpan"></strong></p>
+</body>
+</html>

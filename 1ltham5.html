@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<button onclick="traCuu()">Tra cứu chòm sao</button>
+<script>
+    const stars = ['Polaris','Aldebaran','Deneb','Vega','Altair','Dubhe','Regulus'];
+    const constellations = ['Ursa Minor','Taurus','Cygnus','Lyra','Aquila','Ursa Major','Leo'];
+
+    function timChomSao(name) {
+        if (!name) return null;                     // null khi Cancel
+        name = name.trim().toLowerCase();
+        for (let i = 0; i < stars.length; i++) {
+            if (stars[i].toLowerCase() === name) return constellations[i];
+        }
+        return null;
+    }
+
+    function traCuu() {
+        const nhap = prompt('Nhập tên ngôi sao (ví dụ: Vega):');
+        const kq = timChomSao(nhap);
+        alert(kq ? 'Chòm sao: ' + kq
+            : 'Không tìm thấy! Thử: ' + stars.join(', '));
+    }
+</script>
+
+</body>
+</html>
